@@ -117,9 +117,8 @@ A mermaid comes straight out of a fairy tale. They are exactly what you expect a
 
 _Positive abilities:_
 
-Aqua Breath: the ability to breathe under water.
-Swim speed: you are speedy under water!
-
+Aqua Breath: the ability to breathe under water.  
+Swim speed: you are speedy under water!  
 Like water: you don't sink in water, so you don't have to keep holding your [SPACE] bar.
 
 
