@@ -2,29 +2,21 @@
 
 ## Summary
 
-By the same creator of BetterEnd, BetterNether will add content to your adventures in The Netherlands! I mean uhh... In the Nether. The mod adds more biomes, plants and materials to the Nether to make this adventure a lot more exciting than ever before! There are new tools you can obtain through materials and resources
+By the same creator of BetterEnd, BetterNether will add content to your adventures in The Netherlands! I mean uhh... In the Nether. The mod adds more biomes, plants and materials to the Nether to make this adventure a lot more exciting than ever before! There are new tools you can obtain through materials and resources that can help you with your journey through this newly formed Nether. Beware however, as there are new mobs and dungeons that may form a bigger challenge than you're used to!
 
-With BetterNether your adventures in the fiery dimension will be even more exciting. The mod adds new biomes, plants and materials to the Nether. Among them there are new challenging monsters like the Naga, or dark dungeons where the creatures of Nether have taken over. Your new tools will bring unique improvements that will help you to survive. There are a lot of unique new blocks for builders together with variants of old familiar vanilla blocks.
-
-During the development of this mod, special attention was paid to compatibility with other Nether mods and datapacks. If you have any issues with compatibility or other bugs please let us know in our [Issue Tracker](https://github.com/paulevsGitch/BetterNether/issues).
-
-If you have any questions or want some help - feel free to join our [Discord Server](https://discord.gg/kYuATbYbKW)
-
+The mod features new plants and mobs, unique biomes you've never seen before with a vertical and volumetric biome system. Naturally with the new tools there are recipes and new items. There's actual food to be found and you'll have the ability to farm some materials by using plant or mob farms. As mentioned there will also be new dungeons and/or structures added to the Nether as well. 
  
 
-Features:
-
-Dozens of new plants for the Nether
-New Nether-mobs
-New unique biomes
-Vertical and volumetric biome system (supporting other mods and datapacks)
-Many new materials, recipes, food, tools and items
-Ability to farm some materials using plant farms and mob farms
-Many Nether structures, including big and rare Nether Cities
-Ability to configure presence of blocks, items, structures, biomes and plant density (and a config GUI with ModsMenu mod)
-Integrations with some other mods.
 ## Better Nether in the Shiny SMP pack
+
+We used the BetterNether mod because well... It adds more content to the vanilla content and it's rather compatible with other things. It makes the Nether a lot more dynamic and fun! Even though the Nether already looks amazing, this only adds to the look and challenge! 
 
 ## Download and usage
 
+If you wish to download the FABRIC mod, you can click [here](https://legacy.curseforge.com/minecraft/mc-mods/betternether). If you wish to access the Github page you can use [this link](https://github.com/paulevsGitch/BetterNether/issues) or just go to the wiki [here](https://github.com/paulevsGitch/BetterNether/wiki) or use the Curseforge page to find your way there!
+
 ### Credit and creators
+
+The creator of this mod is once again [Quiqueck](https://legacy.curseforge.com/members/quiqueck/followers) and their team!
+
+We made no changes to the mod ourselves!
