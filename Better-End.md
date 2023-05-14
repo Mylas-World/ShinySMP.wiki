@@ -10,9 +10,7 @@ It also adds new food types and sources, but the really interesting one is the n
 
 There's so much to find in the End now! You won't know where to start!
 
-## Download and
+## Download and usage
 
+You can find the BetterEnd mod on Curseforge [here](https://legacy.curseforge.com/minecraft/mc-mods/betterend) but note this is a FABRIC only mod and there are some requirements for the mod. You can read all of that on their page however or you can go to their [Github page](https://github.com/paulevsGitch/BetterEnd/issues). If you want to check out their wiki I'd suggest going to [this link](https://github.com/paulevsGitch/BetterEnd/wiki) or simply go to the Curseforge page.
 
-
-
-https://legacy.curseforge.com/minecraft/mc-mods/betterend
