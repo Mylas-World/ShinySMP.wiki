@@ -18,7 +18,7 @@ _Difficulty:_ none
 _Description_:
 A human is just a human. The default option with a default experience. 
 
-_Positive abilities: _
+_Positive abilities:_
 None 
 
 _Neutral abilities:_
@@ -136,5 +136,5 @@ Dehydrated: Entering the nether means you might cook! Make sure the cat isn't ne
 ## Creator and credits
 
 The Origin mod for fabric can be found: [here](https://legacy.curseforge.com/minecraft/mc-mods/origins)
-The original creator of this mod is: [this amazing person](https://legacy.curseforge.com/members/edwinmindcraft/projects)
+The original forge creator of this mod is: [this amazing person](https://legacy.curseforge.com/members/edwinmindcraft/projects)
 
