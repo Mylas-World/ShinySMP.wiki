@@ -11,7 +11,7 @@ The modpack mainly has extra building opportunities, but also gives more biomes,
 ## Table of Contents
 
 1. [Origins](https://github.com/Mylas-World/ShinySMP/wiki/Origins)
-2. Oh the Biomes you'll go
+2. [Oh the biomes you'll go](https://github.com/Mylas-World/ShinySMP/wiki/Oh-the-biomes-you'll-go)
 3. Better End
 4. Better Nether
 5. Voice Chat
