@@ -10,53 +10,24 @@ The modpack mainly has extra building opportunities, but also gives more biomes,
 ***
 ## Table of Contents
 
-1. [Origins](https://github.com/Mylas-World/ShinySMP/wiki/Origins)
-2. [Oh the biomes you'll go](https://github.com/Mylas-World/ShinySMP/wiki/Oh-the-biomes-you'll-go)
-3. [Better End](https://github.com/Mylas-World/ShinySMP/wiki/Better-End)
-4. [BetterNether](https://github.com/Mylas-World/ShinySMP/wiki/Better-Nether)
-5. [Voice chat Interaction](https://github.com/Mylas-World/ShinySMP/wiki/Voice-chat)
-6. Sitting
-7. Mouse Tweaks
-8. Eating animation
-9. Emotes
-10. Crawl
-11. Carry On
-12. Simple Hats
-13. Xaero's World Map
-14. Xaero's Minimap
-20. Xaero's Minimap 2
-21. Towns and Towers
-22. Biome Makeover
-23. Chimes
-24. Chipped
-25. Decorative blocks
-26. Chisels N bits
-27. Comforts
-28. Plushie Mod
-29. Macaws
-30. Paintings
-31. Handcrafted
-32. Lets do wine
-33. Twigs
-34. MmmMmm
-35. Drink Beer
-36. Goodall
-37. Mythic Mounts
-38. Naturalist
-39. Unvoted
-40. Creatures from the snow!
-41. Duckling
-42. Beekeeper's hut
-43. Smarter Farmers
-44. Wolves with Armor
-45. Creeper Overhaul
-46. Mobs do parkour
-47. Animal Feeding Trays
-48. AudioPlayer
-49. CC Status
-50. WorldEdit
-51. Create Mod
-52. Open Parties and Claims
+1. Better tridents
+2. [BetterEnd](https://github.com/Mylas-World/ShinySMP/wiki/Better-End)
+3. [BetterNether](https://github.com/Mylas-World/ShinySMP/wiki/Better-Nether)
+4. Carry on
+5. Crawl
+6. FTB
+7. Macaw's
+8. Mobs
+9. [Oh the biomes you'll go](https://github.com/Mylas-World/ShinySMP/wiki/Oh-the-biomes-you'll-go)
+10. [Origins](https://github.com/Mylas-World/ShinySMP/wiki/Origins)
+11. Resource packs
+12. Sodium
+13. Sound Physics Remastered
+14. [Voice chat Interaction](https://github.com/Mylas-World/ShinySMP/wiki/Voice-chat)
+15. World edit
+16. Xaero's
+
+
 
 ***
 ## Credits and owners
