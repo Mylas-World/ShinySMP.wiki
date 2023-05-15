@@ -14,7 +14,7 @@ The modpack mainly has extra building opportunities, but also gives more biomes,
 2. [Oh the biomes you'll go](https://github.com/Mylas-World/ShinySMP/wiki/Oh-the-biomes-you'll-go)
 3. [Better End](https://github.com/Mylas-World/ShinySMP/wiki/Better-End)
 4. [BetterNether](https://github.com/Mylas-World/ShinySMP/wiki/Better-Nether)
-5. Voice Chat
+5. [Voice chat Interaction](https://github.com/Mylas-World/ShinySMP/wiki/Voice-chat)
 6. Sitting
 7. Mouse Tweaks
 8. Eating animation
