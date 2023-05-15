@@ -10,22 +10,22 @@ The modpack mainly has extra building opportunities, but also gives more biomes,
 ***
 ## Table of Contents
 
-1. Better tridents
+1. [Better Tridents](https://github.com/Mylas-World/ShinySMP/wiki/Better-Tridents)
 2. [BetterEnd](https://github.com/Mylas-World/ShinySMP/wiki/Better-End)
 3. [BetterNether](https://github.com/Mylas-World/ShinySMP/wiki/Better-Nether)
-4. Carry on
-5. Crawl
-6. FTB
-7. Macaw's
-8. Mobs
+4. [Carry on](https://github.com/Mylas-World/ShinySMP/wiki/Carry-on)
+5. [Crawl](https://github.com/Mylas-World/ShinySMP/wiki/Crawl)
+6. [FTB](https://github.com/Mylas-World/ShinySMP/wiki/FTB)
+7. [Macaw's](https://github.com/Mylas-World/ShinySMP/wiki/Macaw's)
+8. [Mobs](https://github.com/Mylas-World/ShinySMP/wiki/Mobs)
 9. [Oh the biomes you'll go](https://github.com/Mylas-World/ShinySMP/wiki/Oh-the-biomes-you'll-go)
 10. [Origins](https://github.com/Mylas-World/ShinySMP/wiki/Origins)
-11. Resource packs
-12. Sodium
-13. Sound Physics Remastered
+11. [Resource Packs](https://github.com/Mylas-World/ShinySMP/wiki/Resource-packs)
+12. [Sodium](https://github.com/Mylas-World/ShinySMP/wiki/Sodium)
+13. [Sound Physics Remastered](https://github.com/Mylas-World/ShinySMP/wiki/Sound-Physics-Remastered)
 14. [Voice chat Interaction](https://github.com/Mylas-World/ShinySMP/wiki/Voice-chat)
-15. World edit
-16. Xaero's
+15. [World Edit](https://github.com/Mylas-World/ShinySMP/wiki/World-edit)
+16. [Xaero's](https://github.com/Mylas-World/ShinySMP/wiki/Xaero's)
 
 
 
