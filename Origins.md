@@ -126,11 +126,34 @@ _Neutral abilities:_
 
 None 
 
-
 _Negative abilities:_
 
 Water worker: you're used to being in water so you're better off staying there. During the day you'll get a small bit of weakness which may be a bit annoying at times. 
 Dehydrated: Entering the nether means you might cook! Make sure the cat isn't nearby then! Drink water before you take damage from being dehydrated!
+
+
+### Salamander 
+
+_Difficulty:_ neutral
+
+_Description:_
+
+Dragons. But actually not. Salamanders are nowhere near dragons. But in this world, they're kind of the same. With the.. fire and whatnot. 
+
+_Positive Ability:_
+
+Natural armour: you have sturdy skin that gives you a little bit of protection. 
+Fire immunity: as the name suggests, you're immune to fire.
+Dragon breath: you might not really be a dragon but you can still breathe fire! A lot of it. This is a powerful ability but can only be used till your bar runs out. To replenish it you have to be in lava.
+
+_Neutral Ability:_
+
+None
+
+_Negative Ability:_
+
+Scales: you can't wear diamond armor, or anything stronger than that.
+Heavy weight: you're slower than most people because of your heavy scaled body
 
 
 ## Creator and credits
