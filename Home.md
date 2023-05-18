@@ -1,13 +1,14 @@
 # The Shiny SMP
 
 ## Introduction
-This pack is a **FABRIC** modpack meant to give you a nice and smooth Minecraft experience, adding content that isn't too overwhelming while also adding more of a challenge to the gameplay. Although the modpack is intended for content creators, other people can obviously play with it too. There are several mods in the pack for streamers or youtubers, to make their experience a little better. But these can also be used to host a server with a group of friends with, as the voice mod makes it fun to mess around with. 
+
+This pack is a **FABRIC** modpack meant to give you a nice and smooth Minecraft experience, adding content that isn't too overwhelming while also adding more of a challenge to the gameplay. Although the modpack is intended for content creators, other people can obviously play with it too whether it's on a server or on single player. There are several mods in the pack for streamers or youtubers, to make their experience a little better. But these can also be used to host a server with a group of friends with, as the voice mod makes it fun to mess around with. 
 
 Don't have anyone to play with but still curious? No worries! This modpack doesn't require other people to play with, you can play and enjoy it all on your own. But perhaps you could use a hand to hold once you venture underground or to other dimensions, I know I do.
 The modpack mainly has extra building opportunities, but also gives more biomes, mobs, dimensions and some technology! Lastly, you'll be able to choose a different race and get powers through the Origins mod which are completely custom and made by us, the creators of the pack. Of course a default (human) mode will also be available if you don't want any kind of ability. 
  
 
-***
+
 ## Table of Contents
 
 1. [Better Tridents](https://github.com/Mylas-World/ShinySMP/wiki/Better-Tridents)
@@ -28,7 +29,6 @@ The modpack mainly has extra building opportunities, but also gives more biomes,
 
 
 
-***
 ## Credits and owners
 
 The Shiny SMP does not have any mods that were made by us, we simply packed everything together and made sure all the mods worked together. By our knowledge, there are no heavy bugs in this pack either.
